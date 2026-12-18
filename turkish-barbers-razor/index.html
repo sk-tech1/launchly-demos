@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turkish Barbers Razor — Great Barr, Birmingham | Skin Fades, Hot Towel Shaves</title>
+<meta name="description" content="Turkish Barbers Razor, 75 Collingwood Drive, Great Barr, Birmingham. Rated 5.0 from 850+ Google reviews. Skin fades £17, wash, haircut & styling £15, hot towel shave £15. Book in seconds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141210; --ink2:#1d1a16; --card:#221e19; --line:#37312a;
+  --gold:#c9a24b; --gold2:#e3c476; --cream:#f4ecdd; --muted:#b8ab93;
+  --green:#25d366;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:'Inter',system-ui,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.pole{height:8px;background:repeating-linear-gradient(45deg,var(--gold) 0 14px,var(--ink) 14px 28px,var(--cream) 28px 42px,var(--ink) 42px 56px)}
+header{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
+.nav-links a:hover{color:var(--gold2)}
+.btn{display:inline-block;background:var(--gold);color:#171310;font-weight:700;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;font-size:1rem;transition:transform .15s,background .15s}
+.btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn.small{padding:9px 20px;font-size:.92rem}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.hero{max-width:1080px;margin:0 auto;padding:72px 20px 56px;text-align:center}
+.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;margin:16px 0 14px}
+h1 em{color:var(--gold);font-style:normal}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:1.06rem}
+.rating{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 20px;margin-bottom:30px;font-weight:600}
+.stars{color:var(--gold);letter-spacing:2px}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section{max-width:1080px;margin:0 auto;padding:56px 20px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:34px;max-width:600px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px;display:flex;flex-direction:column;gap:8px}
+.svc h3{font-family:'Playfair Display',serif;font-size:1.25rem}
+.svc .meta{color:var(--muted);font-size:.9rem}
+.svc .price{font-size:1.7rem;font-weight:700;color:var(--gold);margin-top:auto}
+.svc .price small{font-size:.85rem;color:var(--muted);font-weight:500}
+.svc a{margin-top:10px;text-align:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about .panel{background:linear-gradient(150deg,var(--card),var(--ink2));border:1px solid var(--line);border-radius:20px;padding:38px 32px;text-align:center}
+.about .initial{width:92px;height:92px;border-radius:50%;background:var(--gold);color:#171310;font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.about p{color:var(--muted);margin-bottom:14px}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.review p{font-size:1.02rem;margin:12px 0 14px}
+.review .who{color:var(--muted);font-size:.88rem}
+.book-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 28px}
+label{display:block;font-size:.88rem;font-weight:600;color:var(--muted);margin:16px 0 6px}
+label:first-child{margin-top:0}
+input,select{width:100%;background:var(--ink2);border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:13px 14px;font-size:1rem;font-family:inherit}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+form .btn{width:100%;margin-top:24px;padding:15px}
+.confirm{display:none;background:var(--card);border:1px solid var(--gold);border-radius:20px;padding:34px 28px;text-align:center}
+.confirm .tick{width:64px;height:64px;border-radius:50%;background:var(--gold);color:#171310;font-size:2rem;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.confirm p{color:var(--muted);margin:10px 0 20px}
+.info h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin:26px 0 10px}
+.info h3:first-child{margin-top:0}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours td:last-child{text-align:right;color:var(--cream);font-weight:600}
+.info a.link{color:var(--gold2);font-weight:600}
+footer{border-top:1px solid var(--line);padding:34px 20px;text-align:center;color:var(--muted);font-size:.92rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--green);color:#0b2e1a;font-weight:700;border-radius:999px;padding:13px 22px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+@media(max-width:760px){
+  .nav-links{display:none}
+  .about,.book-wrap{grid-template-columns:1fr}
+  .hero{padding-top:52px}
+}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<header>
+  <div class="nav">
+    <div class="logo">Turkish Barbers <span>Razor</span></div>
+    <nav class="nav-links">
+      <a href="#services">Services &amp; Prices</a>
+      <a href="#about">Your Barber</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Find Us</a>
+    </nav>
+    <a class="btn small" href="#book">Book a Chair</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Great Barr · Birmingham</div>
+  <h1>The five-star cut<br>Great Barr <em>trusts.</em></h1>
+  <div class="rating"><span class="stars">★★★★★</span> 5.0 from 850+ Google reviews</div>
+  <p>Precision skin fades, classic Turkish hot towel shaves and head massages — classic barbering with a fresh, contemporary finish, right on Collingwood Drive.</p>
+  <div class="cta-row">
+    <a class="btn" href="#book">Book Your Appointment</a>
+    <a class="btn ghost" href="tel:+447463636622">Call 07463 636622</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Services &amp; Prices</h2>
+  <p class="sub">Straightforward prices, no surprises. Book online in seconds — or just walk in.</p>
+  <div class="services">
+    <div class="svc">
+      <h3>Skin Fade</h3>
+      <div class="meta">20 mins · razor-sharp blend, finished to perfection</div>
+      <div class="price">£17</div>
+      <a class="btn small" href="#book" onclick="pick('Skin Fade — £17')">Book Skin Fade</a>
+    </div>
+    <div class="svc">
+      <h3>Wash, Haircut &amp; Styling</h3>
+      <div class="meta">20 mins · wash, cut and styled finish</div>
+      <div class="price">£15</div>
+      <a class="btn small" href="#book" onclick="pick('Wash, Haircut & Styling — £15')">Book Haircut</a>
+    </div>
+    <div class="svc">
+      <h3>Hot Towel Shave</h3>
+      <div class="meta">30 mins · traditional Turkish shave, hot towels</div>
+      <div class="price">£15</div>
+      <a class="btn small" href="#book" onclick="pick('Hot Towel Shave — £15')">Book Shave</a>
+    </div>
+    <div class="svc">
+      <h3>Afro Haircut</h3>
+      <div class="meta">Expert afro cuts and shape-ups</div>
+      <div class="price">£15</div>
+      <a class="btn small" href="#book" onclick="pick('Afro Haircut — £15')">Book Afro Cut</a>
+    </div>
+    <div class="svc">
+      <h3>Head Massage</h3>
+      <div class="meta">The classic Turkish finish — ask in shop</div>
+      <div class="price"><small>Price in shop</small></div>
+      <a class="btn small" href="#book" onclick="pick('Head Massage')">Book Massage</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div class="panel">
+      <div class="initial">A</div>
+      <h2 style="margin-bottom:4px">Amir</h2>
+      <div class="eyebrow">Your Barber</div>
+    </div>
+    <div>
+      <h2>Considered attention,<br>every single cut.</h2>
+      <p>Amir delivers each grooming experience with considered attention to detail and a refined touch, ensuring that every treatment results in a fresh, stylish finish.</p>
+      <p>Designed for comfort and style — professional stations, relaxed seating and an upbeat atmosphere where precision cuts, fades and grooming are the focus.</p>
+      <div class="tags">
+        <span class="tag">Skin fades</span>
+        <span class="tag">Hot towel shaves</span>
+        <span class="tag">Head massages</span>
+        <span class="tag">Schwarzkopf Professional</span>
+        <span class="tag">Wheelchair accessible</span>
+        <span class="tag">Card accepted</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>850+ five-star reviews</h2>
+  <p class="sub">Rated 5.0 on Google by the people of Great Barr.</p>
+  <div class="reviews">
+    <div class="review">
+      <span class="stars">★★★★★</span>
+      <p>“Best barber in Great Barr. Excellent service.”</p>
+      <div class="who">Google review</div>
+    </div>
+    <div class="review">
+      <span class="stars">★★★★★</span>
+      <p>“First time visiting this barbers — really happy with my haircut.”</p>
+      <div class="who">Treatwell review</div>
+    </div>
+    <div class="review">
+      <span class="stars">★★★★★</span>
+      <p>“Superb.”</p>
+      <div class="who">Treatwell review</div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <h2>Book your chair</h2>
+  <p class="sub">Pick a service and time — we’ll confirm straight away on WhatsApp.</p>
+  <div class="book-wrap">
+    <div>
+      <form id="bookForm">
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="e.g. James Smith" required>
+        <label for="phone">Mobile number</label>
+        <input id="phone" type="tel" placeholder="07xxx xxx xxx" required>
+        <label for="service">Service</label>
+        <select id="service">
+          <option>Skin Fade — £17</option>
+          <option>Wash, Haircut &amp; Styling — £15</option>
+          <option>Hot Towel Shave — £15</option>
+          <option>Afro Haircut — £15</option>
+          <option>Head Massage</option>
+        </select>
+        <label for="date">Preferred date</label>
+        <input id="date" type="date" required>
+        <label for="time">Preferred time</label>
+        <select id="time"></select>
+        <button class="btn" type="submit">Confirm Booking</button>
+      </form>
+      <div class="confirm" id="confirmBox">
+        <div class="tick">✓</div>
+        <h2>You're booked in!</h2>
+        <p id="confirmText"></p>
+        <a class="btn" id="waConfirm" href="#" target="_blank" rel="noopener">Send Confirmation on WhatsApp</a>
+        <p style="margin-top:16px;font-size:.9rem">Need to change it? Call us on <a class="link" href="tel:+447463636622" style="color:var(--gold2);font-weight:600">07463 636622</a>.</p>
+      </div>
+    </div>
+    <div class="info" id="visit">
+      <h3>Opening Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Friday</td><td>9:00am – 7:00pm</td></tr>
+        <tr><td>Saturday</td><td>8:30am – 6:30pm</td></tr>
+        <tr><td>Sunday</td><td>9:00am – 5:00pm</td></tr>
+      </table>
+      <h3>Find Us</h3>
+      <p style="color:var(--muted)">75 Collingwood Drive<br>Great Barr, Birmingham B43 7JW<br>
+      Near Pheasey Church bus stop.</p>
+      <p style="margin-top:12px"><a class="link" href="https://www.google.com/maps/search/?api=1&query=Turkish+Barbers+Razor+75+Collingwood+Drive+Birmingham+B43+7JW" target="_blank" rel="noopener">Get directions →</a></p>
+      <h3>Call Us</h3>
+      <p><a class="link" href="tel:+447463636622">07463 636622</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo" style="margin-bottom:8px">Turkish Barbers <span>Razor</span></div>
+  75 Collingwood Drive, Great Barr, Birmingham B43 7JW · 07463 636622<br>
+  Walk-ins welcome · Card accepted · Wheelchair accessible
+</footer>
+<div class="pole"></div>
+<a class="wa" href="https://wa.me/447463636622?text=Hi%20Turkish%20Barbers%20Razor%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+function pick(s){document.getElementById('service').value=s;}
+var timeSel=document.getElementById('time');
+for(var h=9;h<19;h++){['00','30'].forEach(function(m){
+  var label=(h>12?h-12:h)+':'+m+(h>=12?'pm':'am');
+  var o=document.createElement('option');o.textContent=label;timeSel.appendChild(o);
+});}
+document.getElementById('date').min=new Date().toISOString().split('T')[0];
+document.getElementById('bookForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('name').value.trim();
+  var service=document.getElementById('service').value;
+  var date=document.getElementById('date').value;
+  var time=document.getElementById('time').value;
+  var nice=new Date(date+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+  document.getElementById('confirmText').textContent=
+    'Thanks '+name.split(' ')[0]+' — your '+service.split(' — ')[0]+' is requested for '+nice+' at '+time+'. Tap below and we\u2019ll confirm your chair on WhatsApp right away.';
+  var msg='Hi Turkish Barbers Razor, I\u2019m '+name+'. I\u2019d like to book: '+service+' on '+nice+' at '+time+'. Please confirm. Thanks!';
+  document.getElementById('waConfirm').href='https://wa.me/447463636622?text='+encodeURIComponent(msg);
+  document.getElementById('bookForm').style.display='none';
+  document.getElementById('confirmBox').style.display='block';
+  document.getElementById('confirmBox').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>
